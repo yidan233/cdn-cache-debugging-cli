@@ -1,0 +1,4 @@
+# test urls
+https://example.com
+https://httpbin.org/get
+https://httpbin.org/cache
